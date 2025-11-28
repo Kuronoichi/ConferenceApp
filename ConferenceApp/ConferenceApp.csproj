@@ -1,0 +1,334 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{DA1C5F45-BE80-42B0-8198-48B2209F3F5F}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>ConferenceApp</RootNamespace>
+    <AssemblyName>ConferenceApp</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <ProjectTypeGuids>{60dc8134-eba5-43b8-bcc9-bb4bc16c2548};{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+    <WarningLevel>4</WarningLevel>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="EasyCaptcha.Wpf, Version=0.9.0.3, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\EasyCaptcha.Wpf.0.9.0.3\lib\net45\EasyCaptcha.Wpf.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.2.0\lib\net45\EntityFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework.SqlServer, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.2.0\lib\net45\EntityFramework.SqlServer.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.Xml" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xaml">
+      <RequiredTargetFramework>4.0</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="WindowsBase" />
+    <Reference Include="PresentationCore" />
+    <Reference Include="PresentationFramework" />
+  </ItemGroup>
+  <ItemGroup>
+    <ApplicationDefinition Include="App.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </ApplicationDefinition>
+    <Compile Include="Clasess\Account.cs" />
+    <Compile Include="Database\Activities.cs">
+      <DependentUpon>ConferenceDBModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Database\Cities.cs">
+      <DependentUpon>ConferenceDBModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Database\ConferenceDBModel.Context.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>ConferenceDBModel.Context.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Database\ConferenceDBModel.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>ConferenceDBModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Database\ConferenceDBModel.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>ConferenceDBModel.edmx</DependentUpon>
+    </Compile>
+    <Compile Include="Database\Countries.cs">
+      <DependentUpon>ConferenceDBModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Database\Directions.cs">
+      <DependentUpon>ConferenceDBModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Database\EventActivities.cs">
+      <DependentUpon>ConferenceDBModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Database\Events.cs">
+      <DependentUpon>ConferenceDBModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Database\EventTypes.cs">
+      <DependentUpon>ConferenceDBModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Database\Genders.cs">
+      <DependentUpon>ConferenceDBModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Database\Roles.cs">
+      <DependentUpon>ConferenceDBModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Database\sysdiagrams.cs">
+      <DependentUpon>ConferenceDBModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Database\UserEvent.cs">
+      <DependentUpon>ConferenceDBModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Database\Users.cs">
+      <DependentUpon>ConferenceDBModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\EventWindow.xaml.cs">
+      <DependentUpon>EventWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\JuryModeratorRegistrationWindow.xaml.cs">
+      <DependentUpon>JuryModeratorRegistrationWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\JuryWindow.xaml.cs">
+      <DependentUpon>JuryWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\ModeratorWindow.xaml.cs">
+      <DependentUpon>ModeratorWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\OrganizerWindow.xaml.cs">
+      <DependentUpon>OrganizerWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\PlayerWindow.xaml.cs">
+      <DependentUpon>PlayerWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\ProfileWindow.xaml.cs">
+      <DependentUpon>ProfileWindow.xaml</DependentUpon>
+    </Compile>
+    <Page Include="Windows\AuthorizationWindow.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Windows\EventWindow.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Windows\JuryModeratorRegistrationWindow.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Windows\JuryWindow.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Windows\MainWindow.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Compile Include="App.xaml.cs">
+      <DependentUpon>App.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Windows\AuthorizationWindow.xaml.cs">
+      <DependentUpon>AuthorizationWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\MainWindow.xaml.cs">
+      <DependentUpon>MainWindow.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Page Include="Windows\ModeratorWindow.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Windows\OrganizerWindow.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Windows\PlayerWindow.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Windows\ProfileWindow.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Properties\AssemblyInfo.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EntityDeploy Include="Database\ConferenceDBModel.edmx">
+      <Generator>EntityModelCodeGenerator</Generator>
+      <LastGenOutput>ConferenceDBModel.Designer.cs</LastGenOutput>
+    </EntityDeploy>
+    <None Include="Database\ConferenceDBModel.edmx.diagram">
+      <DependentUpon>ConferenceDBModel.edmx</DependentUpon>
+    </None>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Images\Events\1.jpeg" />
+    <Resource Include="Images\Events\10.jpg" />
+    <Resource Include="Images\Events\11.jpg" />
+    <Resource Include="Images\Events\12.jpg" />
+    <Resource Include="Images\Events\13.jpg" />
+    <Resource Include="Images\Events\14.png" />
+    <Resource Include="Images\Events\15.jpg" />
+    <Resource Include="Images\Events\16.jpg" />
+    <Resource Include="Images\Events\17.jpg" />
+    <Resource Include="Images\Events\18.jpeg" />
+    <Resource Include="Images\Events\19.jpg" />
+    <Resource Include="Images\Events\2.jpeg" />
+    <Resource Include="Images\Events\20.jpg" />
+    <Resource Include="Images\Events\3.jpeg" />
+    <Resource Include="Images\Events\4.jpeg" />
+    <Resource Include="Images\Events\5.png" />
+    <Resource Include="Images\Events\6.jpg" />
+    <Resource Include="Images\Events\7.jpg" />
+    <Resource Include="Images\Events\8.jpeg" />
+    <Resource Include="Images\Events\9.jpg" />
+    <Resource Include="Images\Users\foto1.jpg" />
+    <Resource Include="Images\Users\foto10.jpg" />
+    <Resource Include="Images\Users\foto11.jpg" />
+    <Resource Include="Images\Users\foto12.jpg" />
+    <Resource Include="Images\Users\foto13.jpg" />
+    <Resource Include="Images\Users\foto14.jpg" />
+    <Resource Include="Images\Users\foto15.jpg" />
+    <Resource Include="Images\Users\foto16.jpg" />
+    <Resource Include="Images\Users\foto17.jpg" />
+    <Resource Include="Images\Users\foto18.jpg" />
+    <Resource Include="Images\Users\foto19.jpg" />
+    <Resource Include="Images\Users\foto2.jpg" />
+    <Resource Include="Images\Users\foto20.jpg" />
+    <Resource Include="Images\Users\foto21.jpg" />
+    <Resource Include="Images\Users\foto22.jpg" />
+    <Resource Include="Images\Users\foto23.jpg" />
+    <Resource Include="Images\Users\foto24.jpg" />
+    <Resource Include="Images\Users\foto25.jpg" />
+    <Resource Include="Images\Users\foto26.jpg" />
+    <Resource Include="Images\Users\foto27.jpg" />
+    <Resource Include="Images\Users\foto28.jpg" />
+    <Resource Include="Images\Users\foto29.jpg" />
+    <Resource Include="Images\Users\foto3.jpg" />
+    <Resource Include="Images\Users\foto30.jpg" />
+    <Resource Include="Images\Users\foto31.jpg" />
+    <Resource Include="Images\Users\foto32.jpg" />
+    <Resource Include="Images\Users\foto33.jpg" />
+    <Resource Include="Images\Users\foto34.jpg" />
+    <Resource Include="Images\Users\foto35.jpg" />
+    <Resource Include="Images\Users\foto36.jpg" />
+    <Resource Include="Images\Users\foto37.jpg" />
+    <Resource Include="Images\Users\foto38.jpg" />
+    <Resource Include="Images\Users\foto39.jpg" />
+    <Resource Include="Images\Users\foto4.jpg" />
+    <Resource Include="Images\Users\foto40.jpg" />
+    <Resource Include="Images\Users\foto41.jpg" />
+    <Resource Include="Images\Users\foto42.jpg" />
+    <Resource Include="Images\Users\foto43.jpg" />
+    <Resource Include="Images\Users\foto44.jpg" />
+    <Resource Include="Images\Users\foto45.jpg" />
+    <Resource Include="Images\Users\foto46.jpg" />
+    <Resource Include="Images\Users\foto47.jpg" />
+    <Resource Include="Images\Users\foto48.jpg" />
+    <Resource Include="Images\Users\foto49.jpg" />
+    <Resource Include="Images\Users\foto5.jpg" />
+    <Resource Include="Images\Users\foto50.jpg" />
+    <Resource Include="Images\Users\foto51.jpg" />
+    <Resource Include="Images\Users\foto52.jpg" />
+    <Resource Include="Images\Users\foto53.jpg" />
+    <Resource Include="Images\Users\foto54.jpg" />
+    <Resource Include="Images\Users\foto55.jpg" />
+    <Resource Include="Images\Users\foto56.jpg" />
+    <Resource Include="Images\Users\foto57.jpg" />
+    <Resource Include="Images\Users\foto58.jpg" />
+    <Resource Include="Images\Users\foto59.jpg" />
+    <Resource Include="Images\Users\foto6.jpg" />
+    <Resource Include="Images\Users\foto60.jpg" />
+    <Resource Include="Images\Users\foto61.jpg" />
+    <Resource Include="Images\Users\foto62.jpg" />
+    <Resource Include="Images\Users\foto63.jpg" />
+    <Resource Include="Images\Users\foto64.jpg" />
+    <Resource Include="Images\Users\foto65.jpg" />
+    <Resource Include="Images\Users\foto66.jpg" />
+    <Resource Include="Images\Users\foto67.jpg" />
+    <Resource Include="Images\Users\foto68.jpg" />
+    <Resource Include="Images\Users\foto69.jpg" />
+    <Resource Include="Images\Users\foto7.jpg" />
+    <Resource Include="Images\Users\foto70.jpg" />
+    <Resource Include="Images\Users\foto8.jpg" />
+    <Resource Include="Images\Users\foto9.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{508349B6-6B84-4DF5-91F0-309BEEBAD82D}" />
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <Content Include="Database\ConferenceDBModel.Context.tt">
+      <Generator>TextTemplatingFileGenerator</Generator>
+      <DependentUpon>ConferenceDBModel.edmx</DependentUpon>
+      <LastGenOutput>ConferenceDBModel.Context.cs</LastGenOutput>
+    </Content>
+    <Content Include="Database\ConferenceDBModel.tt">
+      <Generator>TextTemplatingFileGenerator</Generator>
+      <DependentUpon>ConferenceDBModel.edmx</DependentUpon>
+      <LastGenOutput>ConferenceDBModel.cs</LastGenOutput>
+    </Content>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

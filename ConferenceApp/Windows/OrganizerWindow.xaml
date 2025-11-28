@@ -1,0 +1,68 @@
+﻿<Window x:Class="ConferenceApp.Windows.OrganizerWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ConferenceApp.Windows"
+        mc:Ignorable="d"
+        Title="Окно организатора" 
+        WindowStartupLocation="CenterScreen"
+        Height="550" Width="800"
+        MaxHeight="650" MaxWidth="900"
+        MinHeight="500" MinWidth="700">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+
+        <Grid.RowDefinitions>
+            <RowDefinition/>
+            <RowDefinition Height="0.5*"/>
+            <RowDefinition Height="0.5*"/>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+        </Grid.RowDefinitions>
+
+        <Label Grid.Row="0" Grid.Column="0"
+               Grid.ColumnSpan="3"
+               FontSize="18"
+               HorizontalAlignment="Center"
+               Content="Окно организатора"/>
+
+        <Label x:Name="LabelMeetPhrase" 
+            Grid.Row="1" Grid.Column="1"/>
+
+        <Label x:Name="LabelSNP"
+               Grid.Row="2" Grid.Column="1"/>
+
+        <Viewbox Grid.Row="1" Grid.Column="0"
+                 Grid.RowSpan="4"
+                 Margin="50 20 50 20">
+            <Image x:Name="ImageProfile"
+                   Stretch="UniformToFill"/>
+        </Viewbox>
+
+        <Button x:Name="ButtonEvents"
+                Grid.Column="1" Grid.Row="3"
+                Content="Мероприятия"
+                Click="ButtonEvents_Click"/>
+
+        <Button x:Name="ButtonPlayers"
+                Grid.Column="1" Grid.Row="4"
+                Content="Участники"
+                Click="ButtonPlayers_Click"/>
+
+        <Button x:Name="ButtonJuries"
+                Grid.Column="1" Grid.Row="5"
+                Content="Жюри"
+                Click="ButtonJuries_Click"/>
+
+        <Button x:Name="ButtonProfile"
+                Grid.Column="0" Grid.Row="5"
+                Content="Мой профиль"
+                Click="ButtonProfile_Click"/>
+    </Grid>
+</Window>

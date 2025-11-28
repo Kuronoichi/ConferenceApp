@@ -1,0 +1,152 @@
+﻿<Window x:Class="ConferenceApp.Windows.JuryModeratorRegistrationWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ConferenceApp.Windows"
+        mc:Ignorable="d"
+        Title="Регистрация жюри или модератора" 
+        WindowStartupLocation="CenterScreen"
+        Height="450" Width="800"
+        MaxHeight="550" MaxWidth="900"
+        MinHeight="350" MinWidth="700">
+    <Window.Resources>
+        <Style TargetType="TextBox">
+            <Setter Property="Margin" Value="5"/>
+        </Style>
+    </Window.Resources>
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="0.6*"/>
+            <ColumnDefinition/>
+            <ColumnDefinition Width="0.75*"/>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+
+        <Grid.RowDefinitions>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+        </Grid.RowDefinitions>
+
+        <Label Grid.Row="0" Grid.Column="0"
+       Grid.ColumnSpan="4"
+       FontSize="16"
+       HorizontalAlignment="Center"
+       Content="Регистрация жюри или модератора"/>
+
+        <Label Grid.Row="1" Grid.Column="0"
+               Content="Идентификатор"
+               HorizontalAlignment="Right"/>
+        <Label Grid.Row="2" Grid.Column="0"
+               Content="ФИО"
+               HorizontalAlignment="Right"/>
+        <Label Grid.Row="3" Grid.Column="0"
+               Content="Пол"
+               HorizontalAlignment="Right"/>
+        <Label Grid.Row="4" Grid.Column="0"
+               Content="Роль"
+               HorizontalAlignment="Right"/>
+        <Label Grid.Row="5" Grid.Column="0"
+               Content="Почта"
+               HorizontalAlignment="Right"/>
+        <Label Grid.Row="6" Grid.Column="0"
+               Content="Телефон"
+               HorizontalAlignment="Right"/>
+        <Label Grid.Row="7" Grid.Column="0"
+               Content="Направление"
+               HorizontalAlignment="Right"/>
+        <Label Grid.Row="9" Grid.Column="0"
+               Content="Мероприятие"
+               HorizontalAlignment="Right"
+               Visibility="Hidden"/>
+        <Label Grid.Row="7" Grid.Column="2"
+               HorizontalAlignment="Right"
+               Content="Пароль:"/>
+        <Label Grid.Row="8" Grid.Column="2"
+               HorizontalAlignment="Right"
+               Content="Повтор пароля:"/>
+
+        <TextBox x:Name="TextboxId"
+                 Grid.Row="1" Grid.Column="1"
+                 IsEnabled="False"/>
+        <TextBox x:Name="TextboxSNP"
+         Grid.Row="2" Grid.Column="1"/>
+        <ComboBox x:Name="ComboboxGender"
+         Grid.Row="3" Grid.Column="1"
+         DisplayMemberPath="Name"/>
+        <ComboBox x:Name="ComboboxRole"
+         Grid.Row="4" Grid.Column="1"
+                  DisplayMemberPath="Name"/>
+        <TextBox x:Name="TextboxEmail"
+         Grid.Row="5" Grid.Column="1"/>
+        <TextBox x:Name="TextboxPhone"
+         Grid.Row="6" Grid.Column="1"
+         MaxLength="17"
+         Text="+7(___)-___-__-__"/>
+        <ComboBox x:Name="ComboboxDirection"
+         Grid.Row="7" Grid.Column="1"
+                  DisplayMemberPath="Name"/>
+        <ComboBox x:Name="ComboboxEvent"
+         Grid.Row="9" Grid.Column="1"
+         Visibility="Hidden"
+         DisplayMemberPath="Name"/>
+
+        <CheckBox x:Name="CheckBoxEvent"
+            Grid.Row="8" Grid.Column="1"
+            HorizontalAlignment="Right"
+                  Margin="10"
+            Content="Прикрепить к мероприятию" Checked="CheckBoxEvent_Checked"
+                  Unchecked="CheckBoxEvent_Unchecked"/>
+
+        <CheckBox x:Name="CheckBoxVisibilityPassword"
+            Grid.Row="9" Grid.Column="3"
+            HorizontalAlignment="Right"
+                  Margin="10"
+            Content="Показать пароль" Checked="CheckBoxVisibilityPassword_Checked"/>
+
+        <PasswordBox x:Name="PasswordBoxPassword"
+                     Grid.Row="7" Grid.Column="3"
+                     Margin="5"/>
+        <TextBox x:Name="TextBoxPassword"
+                 Grid.Row="7" Grid.Column="3"
+                 Margin="5"
+                 Visibility="Hidden"/>
+        <PasswordBox x:Name="PasswordBoxRepeatPassword"
+                    Grid.Row="8" Grid.Column="3"
+                    Margin="5"/>
+
+
+        <Button Grid.Row="1" Grid.Column="4"
+                Grid.RowSpan="5"
+                x:Name="ButtonImageProfile"
+                Content="Выберите изображение" Click="ButtonImageProfile_Click"/>
+
+        <Image x:Name="ImageProfile"
+       Grid.Row="1" Grid.Column="4"
+       Grid.RowSpan="5"
+       Stretch="Uniform"
+       Visibility="Collapsed"/>
+
+
+        <TextBox x:Name="TextBoxImage"
+                 Visibility="Hidden"/>
+
+        <Button x:Name="ButtonOk"
+                Grid.Column="2" Grid.Row="10"
+                Content="Ок"
+                Margin="50 10 50 10" Click="ButtonOk_Click"/>
+        <Button x:Name="ButtonCancel"
+        Grid.Column="3" Grid.Row="10"
+        Content="Отмена"
+        Margin="50 10 50 10" Click="ButtonCancel_Click"/>
+    </Grid>
+</Window>

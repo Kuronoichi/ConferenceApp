@@ -1,0 +1,63 @@
+﻿<Window x:Class="ConferenceApp.Windows.ProfileWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ConferenceApp.Windows"
+        mc:Ignorable="d"
+        Title="Профиль" 
+        Height="650" Width="800"
+        MaxHeight="700" MaxWidth="900"
+        MinHeight="630" MinWidth="700"
+        WindowStartupLocation="CenterScreen">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition/>
+            <RowDefinition Height="3*"/>
+            <RowDefinition/>
+        </Grid.RowDefinitions>
+
+        <Label Content="Профиль"
+               HorizontalAlignment="Center"
+               FontSize="30"/>
+
+        <StackPanel Grid.Row="1">
+            <StackPanel Orientation="Horizontal">
+                <Label Content="Идентификатор"/>
+                <TextBlock x:Name="TextBlockID"/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal">
+                <Label Content="ФИО"/>
+                <TextBlock x:Name="TextBlockSNP"/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal">
+                <Label Content="Почта"/>
+                <TextBlock x:Name="TextBlockEmail"/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal">
+                <Label Content="Дата рождения"/>
+                <TextBlock x:Name="TextBlockBirth"/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal">
+                <Label Content="Телефон"/>
+                <TextBlock x:Name="TextBlockPhone"/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal">
+                <Label Content="Пол"/>
+                <TextBlock x:Name="TextBlockGender"/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal">
+                <Label Content="Страна"/>
+                <TextBlock x:Name="TextBlockCountry"/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal">
+                <Label Content="Роль"/>
+                <TextBlock x:Name="TextBlockRole"/>
+            </StackPanel>
+        </StackPanel>
+        <Button x:Name="ButtonExit"
+                Grid.Row="2"
+                Content="Выйти"
+                Click="ButtonExit_Click"/>
+    </Grid>
+</Window>
