@@ -76,6 +76,6 @@
                 Grid.Column="1" Grid.Row="3"
                 Grid.ColumnSpan="2"
                 Margin="10"
-                Content="Авторизация" Click="ButtonExit_Click"/>
+                Content="Выход" Click="ButtonExit_Click"/>
     </Grid>
 </Window>

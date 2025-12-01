@@ -7,9 +7,9 @@
         mc:Ignorable="d"
         Title="Регистрация жюри или модератора" 
         WindowStartupLocation="CenterScreen"
-        Height="450" Width="800"
-        MaxHeight="550" MaxWidth="900"
-        MinHeight="350" MinWidth="700">
+        Height="550" Width="800"
+        MaxHeight="650" MaxWidth="900"
+        MinHeight="500" MinWidth="700">
     <Window.Resources>
         <Style TargetType="TextBox">
             <Setter Property="Margin" Value="5"/>

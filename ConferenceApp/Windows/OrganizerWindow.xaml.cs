@@ -50,9 +50,7 @@ namespace ConferenceApp.Windows
 
         private void ButtonEvents_Click(object sender, RoutedEventArgs e)
         {
-            MessageBox.Show("В разработке","Просим прощения",
-                MessageBoxButton.OK
-                ,MessageBoxImage.Warning);
+            new EventWindow().ShowDialog();
         }
 
         private void ButtonProfile_Click(object sender, RoutedEventArgs e)
@@ -62,14 +60,12 @@ namespace ConferenceApp.Windows
 
         private void ButtonJuries_Click(object sender, RoutedEventArgs e)
         {
-            new JuryWindow().Show();
-            Close();
+            new JuryWindow().ShowDialog();
         }
 
         private void ButtonPlayers_Click(object sender, RoutedEventArgs e)
         {
-            new PlayerWindow().Show();
-            Close();
+            new PlayerWindow().ShowDialog();
         }
     }
 }
